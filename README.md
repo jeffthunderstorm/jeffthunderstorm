@@ -16,118 +16,119 @@
 
 ## 🛠️ Tech Stack
 
-### Languages:
+#### 💻 Languages:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css1.svg">
 </p>
 
-### Web Frameworks:
+#### 🌐 Web Frameworks:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react2.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/NextJS/nextjs1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/React/react2.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/NextJS/nextjs1.svg">
 </p>
 
-### UI & Styling:
+#### 🎨 UI & Styling:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TailwindCSS/tailwindcss2.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/styled-components/styled-components1.svg">
-  
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=shadcn,radix,antdesign)
-</p>
-
-### UI Animation:
-<p>
- <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
  
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=gsap)
+ ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=shadcn,radix,antdesign)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TailwindCSS/tailwindcss2.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/styled-components/styled-components1.svg">
 </p>
 
-### State Management & API:
+#### ✨ UI Animation:
 <p>
   
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=zustand,tanstack,reactquery)
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Axios/axios1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/GraphQL/graphql1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ApolloGraphQL/apollographql1.svg">
+ ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=gsap)
+ <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
 </p>
 
-### Version Control:
+#### 🔗 State Management & API:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github1.svg">
   
-[![My Skills](https://skillicons.dev/icons?i=bitbucket)](https://skillicons.dev)
+ ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=zustand,tanstack,reactquery)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Axios/axios1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/GraphQL/graphql1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ApolloGraphQL/apollographql1.svg">
 </p>
 
-### Web Debug Tools:
+#### 🌿 Version Control:
+<p>
+ 
+ [![My Skills](https://skillicons.dev/icons?i=bitbucket)](https://skillicons.dev)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github1.svg">
+  
+</p>
+
+#### 🐞 Web Debug Tool:
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=chromedevtools)
 
-### Code Formatter & Linter:
+#### 🧹 Formatter & Linter:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Prettier/prettier2.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ESLint/eslint1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Prettier/prettier2.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/ESLint/eslint1.svg">
 </p>
 
-### Testing:
+#### 🧪 Testing:
 <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Postman/postman1.svg">
 
-### Design:
+#### 🖌️ Design:
 [![My Skills](https://skillicons.dev/icons?i=figma)](https://skillicons.dev)
 
 
-### Code Editer:
+#### 📝 Code Editer:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode1.svg">
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=cursor)
+ 
+ ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=cursor)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode1.svg">
 </p>
 
 
-### Package Manager:
+#### 📦 Package Manager:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/npm/npm1.svg">
-
-[![My Skills](https://skillicons.dev/icons?i=pnpm)](https://skillicons.dev)
+ 
+ [![My Skills](https://skillicons.dev/icons?i=pnpm)](https://skillicons.dev)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/npm/npm1.svg">
 </p>
 
 
-### Project Management: 
+#### 📋 Project Management: 
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=jira)
 
-### AI Assistant:
+#### 🤖 AI Assistant:
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=chatgpt,claude)
 
-### Deployment:
+#### 🚀 Deployment:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel1.svg">
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=render)
+ 
+ ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=render)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Vercel/vercel1.svg">
 </p>
 
-## Learning
+## 🌱 Learning
 
-### Backend Frameworks:
+#### ⚙️ Backend Frameworks:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/NestJS/nestjs1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Express/express1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/NestJS/nestjs1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Express/express1.svg">
 </p>
 
-### Testing: 
+#### 🧪 Testing: 
 [![My Skills](https://skillicons.dev/icons?i=vitest)](https://skillicons.dev)
 
-### Database & ORM:
+#### 🗄️ Database & ORM:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/PostgreSQL/postgresql1.svg">
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Prisma/prisma1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/PostgreSQL/postgresql1.svg">
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Prisma/prisma1.svg">
 </p>
 
-### Container:
+#### 🐳 Container:
 <p>
-<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg">
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=podman)
+ 
+ ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=podman)
+ <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg">
 </p>
 
 ---
@@ -135,12 +136,15 @@
 ### 📊 GitHub Stats
  
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeffthunderstorm&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffthunderstorm&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=jeffthunderstorm&show_icons=true&theme=algolia&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jeffthunderstorm&layout=compact&theme=algolia&hide_border=true" />
 </p>
+
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeffthunderstorm&hide_border=true" />
 </p>
+
 ---
  
 ### 📫 Connect with Me
@@ -156,6 +160,7 @@
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a> -->
 </p>
+
 ---
  
 <p align="center"><i>⭐️ From <a href="https://github.com/jeffthunderstorm">Jeffy</a></i></p>
