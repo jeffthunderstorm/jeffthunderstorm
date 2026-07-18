@@ -142,7 +142,7 @@
 
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeffthunderstorm&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeffthunderstorm&theme=algolia&hide_border=true" />
 </p>
 
 ---
